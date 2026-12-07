@@ -3,8 +3,8 @@
 Tên nhóm: Cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-DoAnhThu-2A202603815-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
-|---|---|---|---|---|
-| 1 | Đỗ Anh Thư (trưởng nhóm) | 2A202603815 | Làm toàn bộ | chưa |
+|---|---|---|---|-----------------|
+| 1 | Đỗ Anh Thư (trưởng nhóm) | 2A202603815 | Làm toàn bộ | Có              |
 
 # Cá nhân
 

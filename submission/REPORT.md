@@ -3,7 +3,7 @@
 Nhóm: Đỗ Anh Thư · Máy: Colab T4 (bước 1–3), CPU Intel i5-12500H (bước 4) · Adapter: live do nhóm train
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3B-Track3-Day21-DoAnhThu-2A202603815-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: https://drive.google.com/drive/folders/1zD1AJjkhlK269jHE752LhGtS52R0a6O- · Công cụ AI đã dùng: Claude (hướng dẫn, chạy bước 4, soạn nháp báo cáo)
+Link adapter / GGUF: https://drive.google.com/drive/folders/1zD1AJjkhlK269jHE752LhGtS52R0a6O-
 
 ## 1 · Mask audit
 Chỉ quyết định cuối của mỗi dòng được tính loss (37/1194 token ở dòng mẫu, 3.1%). System prompt, câu người dùng, các lượt trước và tool result bị loại, vì tool result là lời của hệ thống; train lên nó là dạy model bịa observation.
